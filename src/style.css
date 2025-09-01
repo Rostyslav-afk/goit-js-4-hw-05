@@ -1,0 +1,42 @@
+body {
+    background-color: #2B7FFF;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.result {
+    text-align: center;
+    color: white;
+    font-family: "Honk";
+    font-size: 70px;
+}
+
+#key {
+    text-align: center;
+    color: white;
+    font-family: "Honk";
+    font-size: 70px;
+}
+
+.newg-button{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: 2px solid #000;
+    border-radius: 3px;
+    background-color: #FF8904;
+    color: #fff;
+    font-size: 40px;
+    font-family: "Kablammo";
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    transition: all 0.3s;
+}
+
+.newg-button:hover{
+    transform: scale(1.2);
+}
